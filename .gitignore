@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*.sqlite
+*.db
+state/
+bridge-db/
+operator-db/
+wallets/
+*.log

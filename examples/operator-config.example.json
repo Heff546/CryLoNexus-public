@@ -1,0 +1,6 @@
+{
+  "network": "CryLoNexus",
+  "chainId": 5546,
+  "rpcUrl": "https://example-rpc",
+  "mode": "watch-only"
+}
